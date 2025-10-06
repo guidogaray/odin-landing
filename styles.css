@@ -1,0 +1,271 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+/*Bordes para vizualizar las cajas*/
+
+
+/* Aplicar font-famiyi en cascada*/
+body {
+    font-family: 'Roboto';
+}
+
+/* Seccion 1 */
+.seccion-1 {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: center;
+}
+
+/*Container centrado seccion 1*/
+.container-centrado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* CONTAINER barra de navegacion y logo*/
+.header {
+    display: flex;
+    width: 100%;
+
+    /*Centrar logo y opciones*/
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 0px 0px 0px;
+    margin-bottom: 1px;
+}
+
+/* Logotipo Web*/
+.header img {
+    width: 100px;
+    height: auto;
+}
+
+.header div {
+    margin-left: 50px;
+}
+
+.header ul {
+    margin-right: 50px;
+}
+
+/* Opciones de Navegacion*/
+.header ul li{
+    margin: 0px 10px 0px 10px;
+    display: inline-block;
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+/* CONTAINER Texto Principal y IMG*/
+.container-1 {
+    display: flex;
+    justify-content: center;
+    padding: 35px 100px 100px 100px;
+}
+
+/* Titulo Principal de la Web*/
+.container-1 h1 {
+    font-size: 48px;
+    color: #f9faf8;
+}
+
+.contenedor-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    max-width: 500px;
+
+    /* estilos :)*/
+    padding: 15px;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    border-left: 1px solid white;
+    border-radius: 15px 0px 0px 15px ;
+}
+
+.contenedor-img {
+    padding: 15px;
+    
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+    border-radius: 0px 15px 15px 0px;
+}
+
+/*Parrafo secundario*/
+.contenedor-text p{
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+/* Boton */
+.contenedor-text button {
+    border: 1px solid white;
+    color: #f9faf8;
+    align-self: center;
+    max-width: 300px;
+    background-color: #3882f6;
+    font-size: 24px;
+    padding: 8px 33px 8px 33px;
+    border-radius:15px;
+}
+
+/*Imagen Principal del sitio*/
+.container-1 img{
+    width: 550px;
+    height: auto;
+    border-radius: 15px;
+}
+
+                             /*Seccion 2*/
+.seccion-2{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    background-color: white;
+}
+
+.container-centrado-2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.text-principal-seccion {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.text-principal-seccion h2 {
+    /*Texto principal seccion 2*/
+    display: inline-block;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.contenedor-secundario {
+    display: flex;
+}
+
+.contprueba {
+    display: flex;
+    flex-direction: column;
+    max-width: 160px;
+    margin-left: 30px;
+}
+
+.cuadrado {
+    border: 4px solid #3882f6;
+    width: 160px;
+    height: 160px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.contprueba p {
+    text-align: center;
+    font-size: 18px;
+    color: #58585a;
+}
+
+                            /*Seccion 3*/
+.seccion-3 {
+    padding: 100px 250px 100px 250px;
+    background-color: #e5e7eb;
+}
+.container-items-centrado {
+    
+
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    color: #e5e7eb;
+}
+
+.item-testimonio p {
+    background-color: #e5e7eb;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+.item-autor {
+    display: flex;
+    justify-content: end;
+}
+
+
+.item-autor strong {
+    background-color: #e5e7eb;
+    color: black;
+    font-size: 30px;
+    font-weight: 1300;    
+}
+
+/* ------------------------------------ SECCION 4* --------------------------------------*/
+.seccion-4 {
+    display: flex;
+    justify-content: center;
+}
+
+.seccion-4 .container-centrado {
+    padding-bottom: 100px;
+    padding-top: 100px;
+}
+
+.seccion-4 .container-centrado .item {
+    display: flex;
+
+    background-color: #3882f6;
+    border-radius: 10px;
+    padding: 25px 125px 25px 125px;
+}
+
+.seccion-4 .container-centrado .item .contenedor-text {
+    border: 0px;
+    border-radius: 0px;
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+}
+
+.seccion-4 .container-centrado .item .contenedor-text h3{
+    font-size: 20px;
+    color: white;
+}
+
+.seccion-4 .container-centrado .item .contenedor-boton {
+    display: flex;
+    align-items: center;
+}
+.seccion-4 .container-centrado .item .contenedor-boton button {
+    font-size: 20px;
+    padding: 5px 15px 5px 15px;
+    border-radius: 5px;
+    color: white;
+    background-color: #3882f6;
+    border: 2px solid white;
+}
+
+.pie {
+    display: flex;
+    background-color: #1f2937;
+    justify-content: center;
+    align-items: center;
+}
+
+.pie .container-centrado {
+    padding: 50px 0px 50px 0px;
+}
+
+.pie .container-centrado p {
+    font-size: 15px;
+    color: white;
+ }
